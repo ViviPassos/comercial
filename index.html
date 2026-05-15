@@ -1,0 +1,492 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Vitoria Maria — Desenvolvedora Web Freelancer</title>
+  <meta name="description" content="Desenvolvendo soluções inteligentes para problemas reais. Landing pages, sistemas web, painéis admin e suporte mensal." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;600;700&family=Archivo:wght@400;500&family=Roboto+Mono:wght@500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="assets/css/style.css" />
+</head>
+<body>
+
+  <!-- PRELOADER -->
+  <div id="preloader">
+    <div class="pre-logo">VM<span>.</span>dev</div>
+    <div class="pre-bar-wrap"><div class="pre-bar"></div></div>
+    <div class="pre-status">Carregando<span class="pre-dots"></span></div>
+  </div>
+
+  <!-- NAVBAR -->
+  <nav id="navbar">
+    <div class="nav-inner">
+      <a href="#hero" class="nav-logo">VM<span>.</span>dev</a>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#servicos" data-pt="Serviços" data-en="Services">Serviços</a></li>
+        <li><a href="#como-funciona" data-pt="Como Funciona" data-en="How It Works">Como Funciona</a></li>
+        <li><a href="#cases" data-pt="Cases" data-en="Cases">Cases</a></li>
+        <li><a href="#investimento" data-pt="Orçamento" data-en="Pricing">Orçamento</a></li>
+        <li><a href="#faq" data-pt="Dúvidas" data-en="FAQ">Dúvidas</a></li>
+      </ul>
+      <div class="nav-right">
+        <div class="lang-switcher" id="langSwitcher">
+          <button class="lang-btn" id="langBtn">PT</button>
+          <div class="lang-dropdown" id="langDropdown">
+            <div class="lang-option active" data-lang="pt"><span class="lang-flag">🇧🇷</span> Português</div>
+            <div class="lang-option" data-lang="en"><span class="lang-flag">🇺🇸</span> English</div>
+          </div>
+        </div>
+        <a href="https://wa.me/5592985408462" target="_blank" class="btn-whatsapp-nav">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg>
+          <span data-pt="WhatsApp" data-en="WhatsApp">WhatsApp</span>
+        </a>
+      </div>
+      <button class="hamburger" id="hamburger"><span></span><span></span><span></span></button>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <section id="hero" class="sec-hero">
+    <div class="container">
+      <div class="hero-inner">
+        <div class="hero-left reveal">
+          <div class="hero-eyebrow" data-pt="Desenvolvedora Web Freelancer · Manaus, AM" data-en="Freelance Web Developer · Manaus, AM">
+            Desenvolvedora Web Freelancer · Manaus, AM
+          </div>
+          <h1 class="hero-name">
+            VITORIA
+            <span class="line2">MARIA.</span>
+          </h1>
+          <p class="hero-tagline" data-pt="Desenvolvendo soluções inteligentes para problemas reais." data-en="Building smart solutions for real problems.">
+            Desenvolvendo soluções inteligentes para problemas reais.
+          </p>
+          <div class="hero-btns">
+            <a href="https://wa.me/5592985408462" target="_blank" class="btn-primary btn-wp">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg>
+              <span data-pt="Solicitar Orçamento" data-en="Request a Quote">Solicitar Orçamento</span>
+            </a>
+            <a href="#servicos" class="btn-ghost" data-pt="Ver Serviços" data-en="See Services">Ver Serviços</a>
+          </div>
+        </div>
+        <div class="hero-deco reveal reveal-d2">
+          <svg viewBox="0 0 400 400" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <circle cx="200" cy="200" r="185" stroke="#8C1946" stroke-width=".8"/>
+            <circle cx="200" cy="200" r="140" stroke="#5A5550" stroke-width=".4"/>
+            <circle cx="200" cy="200" r="90" stroke="#8C1946" stroke-width=".8"/>
+            <circle cx="200" cy="200" r="40" stroke="#5A5550" stroke-width=".4"/>
+            <line x1="15" y1="200" x2="385" y2="200" stroke="#5A5550" stroke-width=".4"/>
+            <line x1="200" y1="15" x2="200" y2="385" stroke="#5A5550" stroke-width=".4"/>
+            <line x1="69" y1="69" x2="331" y2="331" stroke="#8C1946" stroke-width=".4"/>
+            <line x1="331" y1="69" x2="69" y2="331" stroke="#8C1946" stroke-width=".4"/>
+            <ellipse cx="200" cy="200" rx="185" ry="60" stroke="#5A5550" stroke-width=".5" transform="rotate(-25 200 200)"/>
+            <rect x="193" y="193" width="14" height="14" stroke="#8C1946" stroke-width="1" transform="rotate(45 200 200)"/>
+            <circle cx="200" cy="15" r="3" fill="#8C1946"/>
+            <circle cx="200" cy="385" r="3" fill="#8C1946"/>
+            <circle cx="15" cy="200" r="3" fill="#8C1946"/>
+            <circle cx="385" cy="200" r="3" fill="#8C1946"/>
+          </svg>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SOBRE -->
+  <section id="sobre" class="sec-alt">
+    <div class="container">
+      <div class="sobre-grid reveal">
+        <div class="sobre-stats">
+          <div class="stat-card">
+            <div class="stat-num">4+</div>
+            <div class="stat-label" data-pt="Projetos Entregues" data-en="Delivered Projects">Projetos Entregues</div>
+          </div>
+          <div class="stat-card">
+            <div class="stat-num">2+</div>
+            <div class="stat-label" data-pt="Anos de Experiência" data-en="Years of Experience">Anos de Experiência</div>
+          </div>
+          <div class="stat-card">
+            <div class="stat-num">Full</div>
+            <div class="stat-label" data-pt="Stack · Front e Back" data-en="Stack · Front & Back">Stack · Front e Back</div>
+          </div>
+          <div class="stat-card">
+            <div class="stat-num">100%</div>
+            <div class="stat-label" data-pt="Atenção ao Projeto" data-en="Dedicated Attention">Atenção ao Projeto</div>
+          </div>
+        </div>
+        <div class="sobre-text">
+          <p data-pt="Sou desenvolvedora web fullstack com experiência real em projetos do zero à entrega — sites, sistemas com painel admin, integrações e produtos digitais." data-en="I'm a fullstack web developer with real experience in projects from scratch to delivery — sites, systems with admin panels, integrations and digital products.">
+            Sou desenvolvedora web fullstack com experiência real em projetos do zero à entrega — sites, sistemas com painel admin, integrações e produtos digitais.
+          </p>
+          <p data-pt="O que me diferencia é entregar sistemas completos e escaláveis — não apenas um site bonito, mas uma solução que realmente funciona. Atendimento direto, sem intermediários e com suporte contínuo." data-en="What sets me apart is delivering complete and scalable systems — not just a pretty website, but a solution that actually works. Direct service, no middlemen, and continuous support.">
+            O que me diferencia é entregar sistemas completos e escaláveis — não apenas um site bonito, mas uma solução que realmente funciona. Atendimento direto, sem intermediários e com suporte contínuo.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SERVIÇOS -->
+  <section id="servicos" class="sec-base">
+    <div class="container">
+      <div class="sec-header reveal">
+        <div class="sec-label" data-pt="Serviços" data-en="Services">Serviços</div>
+        <h2 class="sec-title" data-pt="O que eu entrego" data-en="What I deliver">O que eu entrego</h2>
+        <p class="sec-sub" data-pt="Soluções sob medida para cada etapa do seu negócio digital." data-en="Tailored solutions for every stage of your digital business.">Soluções sob medida para cada etapa do seu negócio digital.</p>
+      </div>
+      <div class="servicos-grid reveal">
+
+        <div class="servico-card">
+          <div class="servico-icon">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M3 9l9-7 9 7v11a2 2 0 01-2 2H5a2 2 0 01-2-2z"/></svg>
+          </div>
+          <div class="servico-name" data-pt="Landing Page" data-en="Landing Page">Landing Page</div>
+          <p class="servico-desc" data-pt="Página focada em conversão para captar clientes ou divulgar um produto com clareza." data-en="Conversion-focused page to attract clients or promote a product clearly.">Página focada em conversão para captar clientes ou divulgar um produto com clareza.</p>
+        </div>
+
+        <div class="servico-card">
+          <div class="servico-icon">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="2" y="3" width="20" height="14" rx="2"/><path d="M8 21h8M12 17v4"/></svg>
+          </div>
+          <div class="servico-name" data-pt="Site Institucional" data-en="Institutional Site">Site Institucional</div>
+          <p class="servico-desc" data-pt="Presença digital profissional com apresentação completa da sua empresa, serviços e contato." data-en="Professional digital presence with complete presentation of your company, services and contact.">Presença digital profissional com apresentação completa da sua empresa, serviços e contato.</p>
+        </div>
+
+        <div class="servico-card">
+          <div class="servico-icon">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 20h9"/><path d="M16.5 3.5a2.121 2.121 0 013 3L7 19l-4 1 1-4L16.5 3.5z"/></svg>
+          </div>
+          <div class="servico-name" data-pt="Blog com CMS Próprio" data-en="Blog with Custom CMS">Blog com CMS Próprio</div>
+          <p class="servico-desc" data-pt="Blog integrado com painel de publicação exclusivo. Sem WordPress, sem mensalidade de plataforma." data-en="Integrated blog with exclusive publishing panel. No WordPress, no platform fees.">Blog integrado com painel de publicação exclusivo. Sem WordPress, sem mensalidade de plataforma.</p>
+        </div>
+
+        <div class="servico-card">
+          <div class="servico-icon">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M9 5H7a2 2 0 00-2 2v12a2 2 0 002 2h10a2 2 0 002-2V7a2 2 0 00-2-2h-2"/><rect x="9" y="3" width="6" height="4" rx="1"/></svg>
+          </div>
+          <div class="servico-name" data-pt="Cardápio Digital / Catálogo" data-en="Digital Menu / Catalog">Cardápio Digital / Catálogo</div>
+          <p class="servico-desc" data-pt="Cardápio ou catálogo online com painel de gestão de produtos e pedidos via WhatsApp." data-en="Online menu or catalog with product management panel and WhatsApp ordering.">Cardápio ou catálogo online com painel de gestão de produtos e pedidos via WhatsApp.</p>
+        </div>
+
+        <div class="servico-card featured">
+          <div class="servico-icon">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="2" y="3" width="20" height="14" rx="2"/><path d="M6 7h4M6 11h8"/></svg>
+          </div>
+          <div class="servico-name" data-pt="Sistema Web + Painel Admin" data-en="Web System + Admin Panel">Sistema Web + Painel Admin</div>
+          <p class="servico-desc" data-pt="Sistema completo com área pública e painel administrativo — gestão de dados, usuários e conteúdo." data-en="Complete system with public area and admin panel — data, user and content management.">Sistema completo com área pública e painel administrativo — gestão de dados, usuários e conteúdo.</p>
+        </div>
+
+        <div class="servico-card">
+          <div class="servico-icon">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M21 16V8a2 2 0 00-1-1.73l-7-4a2 2 0 00-2 0l-7 4A2 2 0 003 8v8a2 2 0 001 1.73l7 4a2 2 0 002 0l7-4A2 2 0 0021 16z"/></svg>
+          </div>
+          <div class="servico-name" data-pt="SaaS Básico" data-en="Basic SaaS">SaaS Básico</div>
+          <p class="servico-desc" data-pt="Produto digital com acesso por plano — ideal para serviços recorrentes ou ferramentas simples." data-en="Digital product with plan-based access — ideal for recurring services or simple tools.">Produto digital com acesso por plano — ideal para serviços recorrentes ou ferramentas simples.</p>
+        </div>
+
+        <div class="servico-card">
+          <div class="servico-icon">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M21 15a2 2 0 01-2 2H7l-4 4V5a2 2 0 012-2h14a2 2 0 012 2z"/></svg>
+          </div>
+          <div class="servico-name" data-pt="Integração WhatsApp" data-en="WhatsApp Integration">Integração WhatsApp</div>
+          <p class="servico-desc" data-pt="Botão ou fluxo de atendimento via WhatsApp em qualquer site ou sistema já existente." data-en="WhatsApp button or service flow for any existing website or system.">Botão ou fluxo de atendimento via WhatsApp em qualquer site ou sistema já existente.</p>
+        </div>
+
+        <div class="servico-card">
+          <div class="servico-icon">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+          </div>
+          <div class="servico-name" data-pt="Suporte e Manutenção Mensal" data-en="Monthly Support & Maintenance">Suporte e Manutenção Mensal</div>
+          <p class="servico-desc" data-pt="Plano mensal para manter seu site ou sistema funcionando, atualizado e com melhorias contínuas." data-en="Monthly plan to keep your site or system running, updated and continuously improved.">Plano mensal para manter seu site ou sistema funcionando, atualizado e com melhorias contínuas.</p>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- COMO FUNCIONA -->
+  <section id="como-funciona" class="sec-alt">
+    <div class="container">
+      <div class="sec-header reveal">
+        <div class="sec-label" data-pt="Processo" data-en="Process">Processo</div>
+        <h2 class="sec-title" data-pt="Como funciona" data-en="How it works">Como funciona</h2>
+        <p class="sec-sub" data-pt="Do primeiro contato à entrega — claro e sem surpresas." data-en="From first contact to delivery — clear and no surprises.">Do primeiro contato à entrega — claro e sem surpresas.</p>
+      </div>
+      <div class="steps-grid reveal">
+
+        <div class="step-card">
+          <div class="step-num">01</div>
+          <div class="step-name" data-pt="Conversa Inicial" data-en="Initial Call">Conversa Inicial</div>
+          <p class="step-desc" data-pt="Entendo seu negócio, o problema que precisa resolver e o que espera do projeto." data-en="I understand your business, the problem to solve and what you expect from the project.">Entendo seu negócio, o problema que precisa resolver e o que espera do projeto.</p>
+        </div>
+
+        <div class="step-card">
+          <div class="step-num">02</div>
+          <div class="step-name" data-pt="Proposta" data-en="Proposal">Proposta</div>
+          <p class="step-desc" data-pt="Apresento escopo, prazo e valor. Tudo formalizado antes de qualquer início." data-en="I present scope, timeline and pricing. Everything formalized before any start.">Apresento escopo, prazo e valor. Tudo formalizado antes de qualquer início.</p>
+        </div>
+
+        <div class="step-card">
+          <div class="step-num">03</div>
+          <div class="step-name" data-pt="Desenvolvimento" data-en="Development">Desenvolvimento</div>
+          <p class="step-desc" data-pt="Mão na massa com atualizações periódicas para você acompanhar o progresso." data-en="Hands on, with periodic updates so you can track progress.">Mão na massa com atualizações periódicas para você acompanhar o progresso.</p>
+        </div>
+
+        <div class="step-card">
+          <div class="step-num">04</div>
+          <div class="step-name" data-pt="Entrega" data-en="Delivery">Entrega</div>
+          <p class="step-desc" data-pt="Projeto no ar, testado e com apresentação completa de tudo que foi desenvolvido." data-en="Project live, tested and with a full presentation of everything built.">Projeto no ar, testado e com apresentação completa de tudo que foi desenvolvido.</p>
+        </div>
+
+        <div class="step-card">
+          <div class="step-num">05</div>
+          <div class="step-name" data-pt="Suporte" data-en="Support">Suporte</div>
+          <p class="step-desc" data-pt="Seu projeto continua evoluindo com plano de suporte mensal para correções e melhorias." data-en="Your project keeps evolving with a monthly support plan for fixes and improvements.">Seu projeto continua evoluindo com plano de suporte mensal para correções e melhorias.</p>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- CASES -->
+  <section id="cases" class="sec-base">
+    <div class="container">
+      <div class="sec-header reveal">
+        <div class="sec-label" data-pt="Cases" data-en="Cases">Cases</div>
+        <h2 class="sec-title" data-pt="Problemas reais, soluções reais" data-en="Real problems, real solutions">Problemas reais, soluções reais</h2>
+        <p class="sec-sub" data-pt="Projetos entregues e funcionando para clientes reais." data-en="Projects delivered and running for real clients.">Projetos entregues e funcionando para clientes reais.</p>
+      </div>
+      <div class="cases-grid reveal">
+
+        <div class="case-card">
+          <div class="case-img"><img src="assets/img/niko.png" alt="Niko Trudel" /></div>
+          <div class="case-body">
+            <div class="case-tag" data-pt="Cardápio Digital + Dashboard" data-en="Digital Menu + Dashboard">Cardápio Digital + Dashboard</div>
+            <div class="case-name">Niko Trudel</div>
+            <div class="case-block">
+              <span class="case-label" data-pt="Problema" data-en="Problem">Problema</span>
+              <p data-pt="O restaurante precisava de um cardápio online integrado ao site, onde o cliente pudesse ver os produtos e fazer pedidos diretamente." data-en="The restaurant needed an online menu integrated into the site, where customers could see products and place orders directly.">O restaurante precisava de um cardápio online integrado ao site, onde o cliente pudesse ver os produtos e fazer pedidos diretamente.</p>
+            </div>
+            <div class="case-block">
+              <span class="case-label" data-pt="Solução" data-en="Solution">Solução</span>
+              <p data-pt="Site institucional + cardápio dinâmico com painel admin para cadastro de produtos + pedidos enviados direto ao WhatsApp." data-en="Institutional site + dynamic menu with admin panel for product registration + orders sent directly to WhatsApp.">Site institucional + cardápio dinâmico com painel admin para cadastro de produtos + pedidos enviados direto ao WhatsApp.</p>
+            </div>
+            <div class="case-techs">
+              <span class="tag">HTML</span><span class="tag">CSS</span><span class="tag">JavaScript</span><span class="tag">Firebase</span>
+            </div>
+            <a href="https://sitenikotrudel.web.app/" target="_blank" rel="noopener" class="case-link">
+              <span data-pt="Ver projeto" data-en="View project">Ver projeto</span>
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+            </a>
+          </div>
+        </div>
+
+        <div class="case-card">
+          <div class="case-img"><img src="assets/img/voa.png" alt="Voa Contábil" /></div>
+          <div class="case-body">
+            <div class="case-tag" data-pt="Site + Blog + Painel Admin" data-en="Site + Blog + Admin Panel">Site + Blog + Painel Admin</div>
+            <div class="case-name">Voa Contábil</div>
+            <div class="case-block">
+              <span class="case-label" data-pt="Problema" data-en="Problem">Problema</span>
+              <p data-pt="Escritório de contabilidade precisava de presença digital com blog para atrair clientes através de conteúdo técnico." data-en="Accounting firm needed digital presence with a blog to attract clients through technical content.">Escritório de contabilidade precisava de presença digital com blog para atrair clientes através de conteúdo técnico.</p>
+            </div>
+            <div class="case-block">
+              <span class="case-label" data-pt="Solução" data-en="Solution">Solução</span>
+              <p data-pt="Site institucional + blog com painel admin próprio para gestão de artigos — sem WordPress, sem mensalidade de plataforma." data-en="Institutional site + blog with its own admin panel for article management — no WordPress, no platform fees.">Site institucional + blog com painel admin próprio para gestão de artigos — sem WordPress, sem mensalidade de plataforma.</p>
+            </div>
+            <div class="case-techs">
+              <span class="tag">HTML</span><span class="tag">CSS</span><span class="tag">PHP</span><span class="tag">MySQL</span>
+            </div>
+            <a href="https://voacontabil.com.br/" target="_blank" rel="noopener" class="case-link">
+              <span data-pt="Ver projeto" data-en="View project">Ver projeto</span>
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+            </a>
+          </div>
+        </div>
+
+        <div class="case-card">
+          <div class="case-img"><img src="assets/img/am.png" alt="AM Consultoria Qualisan" /></div>
+          <div class="case-body">
+            <div class="case-tag" data-pt="Site + Blog + Painel Admin" data-en="Site + Blog + Admin Panel">Site + Blog + Painel Admin</div>
+            <div class="case-name">AM Consultoria Qualisan</div>
+            <div class="case-block">
+              <span class="case-label" data-pt="Problema" data-en="Problem">Problema</span>
+              <p data-pt="Consultoria em segurança alimentar precisava de autoridade digital e canal para publicar artigos técnicos." data-en="Food safety consultancy needed digital authority and a channel to publish technical articles.">Consultoria em segurança alimentar precisava de autoridade digital e canal para publicar artigos técnicos.</p>
+            </div>
+            <div class="case-block">
+              <span class="case-label" data-pt="Solução" data-en="Solution">Solução</span>
+              <p data-pt="Site institucional + blog técnico com painel de administração completo para gestão de conteúdo e artigos." data-en="Institutional site + technical blog with complete admin panel for content and article management.">Site institucional + blog técnico com painel de administração completo para gestão de conteúdo e artigos.</p>
+            </div>
+            <div class="case-techs">
+              <span class="tag">HTML</span><span class="tag">CSS</span><span class="tag">PHP</span><span class="tag">MySQL</span>
+            </div>
+            <a href="https://amconsultoriaqualisan.com.br/" target="_blank" rel="noopener" class="case-link">
+              <span data-pt="Ver projeto" data-en="View project">Ver projeto</span>
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+            </a>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- INVESTIMENTO -->
+  <section id="investimento" class="sec-pricing">
+    <div class="container">
+      <div class="sec-header reveal">
+        <div class="sec-label" data-pt="Orçamento" data-en="Pricing">Orçamento</div>
+        <h2 class="sec-title" data-pt="Números de entrada. Escopo a fechar contigo." data-en="Starting numbers. Scope to close with you.">Números de entrada. Escopo a fechar contigo.</h2>
+        <p class="sec-sub" data-pt="As faixas abaixo são pontos de partida. O valor final fecha depois de alinharmos o que o seu projeto realmente exige." data-en="The ranges below are starting points. The final price is set after we align what your project really requires.">As faixas abaixo são pontos de partida. O valor final fecha depois de alinharmos o que o seu projeto realmente exige.</p>
+      </div>
+
+      <div class="pricing-cards reveal">
+
+        <div class="pricing-card">
+          <div class="pricing-name" data-pt="Presença Digital" data-en="Digital Presence">Presença Digital</div>
+          <div class="pricing-sub" data-pt="Landing Page · Site Institucional" data-en="Landing Page · Institutional Site">Landing Page · Site Institucional</div>
+          <div class="pricing-from" data-pt="A PARTIR DE" data-en="STARTING AT">A PARTIR DE</div>
+          <div class="pricing-value">R$ <strong>600</strong></div>
+          <div class="pricing-usd">$ 200 USD</div>
+          <p class="pricing-desc" data-pt="Site bem feito, responsivo e com SEO básico. Ideal para quem está começando ou precisa de uma página forte para captar clientes." data-en="Well-crafted, responsive site with basic SEO. Ideal for those starting out or needing a strong page to attract clients.">Site bem feito, responsivo e com SEO básico. Ideal para quem está começando ou precisa de uma página forte para captar clientes.</p>
+          <a href="https://wa.me/5592985408462" target="_blank" class="pricing-btn">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg>
+            <span data-pt="Falar no WhatsApp" data-en="Chat on WhatsApp">Falar no WhatsApp</span>
+          </a>
+        </div>
+
+        <div class="pricing-card featured">
+          <div class="pricing-badge" data-pt="Mais completo" data-en="Most complete">Mais completo</div>
+          <div class="pricing-name" data-pt="Sistema Completo" data-en="Complete System">Sistema Completo</div>
+          <div class="pricing-sub" data-pt="Site + Blog / Cardápio + Painel Admin" data-en="Site + Blog / Menu + Admin Panel">Site + Blog / Cardápio + Painel Admin</div>
+          <div class="pricing-from" data-pt="A PARTIR DE" data-en="STARTING AT">A PARTIR DE</div>
+          <div class="pricing-value">R$ <strong>1.800</strong></div>
+          <div class="pricing-usd">$ 600 USD</div>
+          <p class="pricing-desc" data-pt="Solução completa com área pública e painel de gestão. Frontend, backend e banco de dados integrados e funcionando." data-en="Complete solution with public area and management panel. Frontend, backend and database integrated and working.">Solução completa com área pública e painel de gestão. Frontend, backend e banco de dados integrados e funcionando.</p>
+          <a href="https://wa.me/5592985408462" target="_blank" class="pricing-btn featured-btn">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg>
+            <span data-pt="Falar no WhatsApp" data-en="Chat on WhatsApp">Falar no WhatsApp</span>
+          </a>
+        </div>
+
+        <div class="pricing-card">
+          <div class="pricing-name" data-pt="Produto Digital" data-en="Digital Product">Produto Digital</div>
+          <div class="pricing-sub" data-pt="SaaS Básico · Sistema sob Medida" data-en="Basic SaaS · Custom System">SaaS Básico · Sistema sob Medida</div>
+          <div class="pricing-from" data-pt="ORÇAMENTO ABERTO" data-en="OPEN QUOTE">ORÇAMENTO ABERTO</div>
+          <div class="pricing-value open" data-pt="Sob proposta" data-en="On proposal">Sob proposta</div>
+          <div class="pricing-usd">&nbsp;</div>
+          <p class="pricing-desc" data-pt="Cada projeto é único. Fluxo, integrações, banco de dados e funcionalidades específicas mapeados antes do valor — sem achismo de escopo." data-en="Each project is unique. Flow, integrations, database and specific features mapped before the price — no scope guessing.">Cada projeto é único. Fluxo, integrações, banco de dados e funcionalidades específicas mapeados antes do valor — sem achismo de escopo.</p>
+          <a href="https://wa.me/5592985408462" target="_blank" class="pricing-btn">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg>
+            <span data-pt="Falar no WhatsApp" data-en="Chat on WhatsApp">Falar no WhatsApp</span>
+          </a>
+        </div>
+
+      </div>
+
+      <p class="pricing-note reveal" data-pt="*Valores indicativos após alinhamento de conteúdo e materiais da sua parte. Pagamento: 50% de entrada + restante parcelado conforme acordado." data-en="*Indicative values after aligning content and materials on your end. Payment: 50% upfront + remainder in installments as agreed.">
+        *Valores indicativos após alinhamento de conteúdo e materiais da sua parte. Pagamento: 50% de entrada + restante parcelado conforme acordado.
+      </p>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" class="sec-base">
+    <div class="container">
+      <div class="sec-header reveal">
+        <div class="sec-label">FAQ</div>
+        <h2 class="sec-title" data-pt="Dúvidas frequentes" data-en="Frequently asked questions">Dúvidas frequentes</h2>
+      </div>
+      <div class="faq-list reveal">
+
+        <div class="faq-item">
+          <button class="faq-q">
+            <span data-pt="Qual o prazo de entrega?" data-en="What is the delivery timeline?">Qual o prazo de entrega?</span>
+            <svg class="faq-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 9l6 6 6-6"/></svg>
+          </button>
+          <div class="faq-a"><p data-pt="Depende da complexidade. Uma landing page pode ser entregue em poucos dias, já um sistema com painel admin requer análise prévia para definir o prazo real. Por isso a conversa inicial é essencial." data-en="It depends on complexity. A landing page can be delivered in a few days, while a system with an admin panel requires prior analysis to define a realistic timeline. That's why the initial conversation is essential.">Depende da complexidade. Uma landing page pode ser entregue em poucos dias, já um sistema com painel admin requer análise prévia para definir o prazo real. Por isso a conversa inicial é essencial.</p></div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-q">
+            <span data-pt="Como funciona o pagamento?" data-en="How does payment work?">Como funciona o pagamento?</span>
+            <svg class="faq-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 9l6 6 6-6"/></svg>
+          </button>
+          <div class="faq-a"><p data-pt="50% de entrada para iniciar o desenvolvimento e o restante parcelado conforme acordado. Tudo formalizado em proposta antes de começar." data-en="50% upfront to start development and the remainder in installments as agreed. Everything formalized in a proposal before starting.">50% de entrada para iniciar o desenvolvimento e o restante parcelado conforme acordado. Tudo formalizado em proposta antes de começar.</p></div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-q">
+            <span data-pt="O site vai aparecer no Google?" data-en="Will the site appear on Google?">O site vai aparecer no Google?</span>
+            <svg class="faq-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 9l6 6 6-6"/></svg>
+          </button>
+          <div class="faq-a"><p data-pt="Todo projeto é desenvolvido com boas práticas que favorecem o SEO básico — estrutura semântica, velocidade e responsividade. SEO avançado e estratégia de conteúdo são serviços à parte." data-en="Every project is developed with best practices that support basic SEO — semantic structure, speed and responsiveness. Advanced SEO and content strategy are separate services.">Todo projeto é desenvolvido com boas práticas que favorecem o SEO básico — estrutura semântica, velocidade e responsividade. SEO avançado e estratégia de conteúdo são serviços à parte.</p></div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-q">
+            <span data-pt="Preciso pagar hospedagem?" data-en="Do I need to pay for hosting?">Preciso pagar hospedagem?</span>
+            <svg class="faq-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 9l6 6 6-6"/></svg>
+          </button>
+          <div class="faq-a"><p data-pt="Utilizo Firebase, Vercel e Supabase — plataformas com planos gratuitos generosos. Projetos com armazenamento de mídia podem ter custo de storage, o que será informado no orçamento." data-en="I use Firebase, Vercel and Supabase — platforms with generous free plans. Projects with media storage may have storage costs, which will be informed in the quote.">Utilizo Firebase, Vercel e Supabase — plataformas com planos gratuitos generosos. Projetos com armazenamento de mídia podem ter custo de storage, o que será informado no orçamento.</p></div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-q">
+            <span data-pt="Posso alterar algo depois da entrega?" data-en="Can I change something after delivery?">Posso alterar algo depois da entrega?</span>
+            <svg class="faq-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 9l6 6 6-6"/></svg>
+          </button>
+          <div class="faq-a"><p data-pt="Pequenos ajustes estão cobertos pelo plano de suporte mensal. Mudanças no fluxo ou arquitetura do sistema requerem nova análise e orçamento." data-en="Small adjustments are covered by the monthly support plan. Changes to system flow or architecture require a new analysis and quote.">Pequenos ajustes estão cobertos pelo plano de suporte mensal. Mudanças no fluxo ou arquitetura do sistema requerem nova análise e orçamento.</p></div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-q">
+            <span data-pt="O que preciso ter pronto para começar?" data-en="What do I need ready to start?">O que preciso ter pronto para começar?</span>
+            <svg class="faq-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 9l6 6 6-6"/></svg>
+          </button>
+          <div class="faq-a"><p data-pt="Ideal ter: logo, textos, imagens ou referências visuais e clareza sobre o que o sistema precisa fazer. Não se preocupe se não tiver tudo — alinhamos na conversa inicial." data-en="Ideal to have: logo, texts, images or visual references and clarity about what the system needs to do. Don't worry if you don't have everything — we align this in the initial conversation.">Ideal ter: logo, textos, imagens ou referências visuais e clareza sobre o que o sistema precisa fazer. Não se preocupe se não tiver tudo — alinhamos na conversa inicial.</p></div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA FINAL -->
+  <section id="contato" class="sec-dark">
+    <div class="container">
+      <div class="contato-inner reveal">
+        <div class="sec-label light" data-pt="Contato" data-en="Contact">Contato</div>
+        <h2 class="sec-title light" data-pt="Vamos construir algo juntos?" data-en="Let's build something together?">Vamos construir algo juntos?</h2>
+        <p class="contato-desc" data-pt="Me conta sobre o seu projeto. A conversa inicial é gratuita e sem compromisso." data-en="Tell me about your project. The initial conversation is free and non-binding.">Me conta sobre o seu projeto. A conversa inicial é gratuita e sem compromisso.</p>
+        <div class="contato-btns">
+          <a href="https://wa.me/5592985408462" target="_blank" class="btn-primary btn-wp">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg>
+            <span data-pt="Falar no WhatsApp" data-en="Chat on WhatsApp">Falar no WhatsApp</span>
+          </a>
+          <a href="mailto:vitoriapassos42@gmail.com" class="btn-ghost-light">vitoriapassos42@gmail.com</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="footer-inner">
+      <div class="footer-logo">VM<span>.</span>dev</div>
+      <div class="footer-copy" data-pt="Desenvolvido por Vitoria Maria © 2025" data-en="Developed by Vitoria Maria © 2025">Desenvolvido por Vitoria Maria © 2025</div>
+      <div class="footer-links">
+        <a href="https://github.com/ViviPassos" target="_blank">GitHub</a>
+        <a href="https://www.linkedin.com/in/vitoria-passos-179610254/" target="_blank">LinkedIn</a>
+        <a href="https://wa.me/5592985408462" target="_blank">WhatsApp</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- WHATSAPP FLOAT -->
+  <a href="https://wa.me/5592985408462" target="_blank" class="wp-float" aria-label="WhatsApp">
+    <svg width="26" height="26" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg>
+  </a>
+
+  <script src="assets/js/script.js"></script>
+</body>
+</html>
